@@ -2,8 +2,9 @@
 **JavaScript** был создан в 1995 году, но очень быстро, в 1997 году, он был стандартизирован в организации по стандартизации **ECMA International** под названием **ECMAScript**. **ECMAScript** определяет базовый синтаксис языка и его основные механизмы, но сам по себе он мало что делает. Как и любому другому языку программирования, ему нужна стандартная библиотека, чтобы его действительно можно было использовать. В наши дни есть две разновидности JavaScript (2018 год):
 * **JavaScript в браузер**е - здесь мы получаем набор утилит: для изменения нашего HTML-документа (**DOM**), для создания сетевых запросов (**Fetch XML Http Request**), для управления данными (**Web Storage Indexed DB**), рендеринга звука и графики (**Web Audio, Web GL, Canvas 2D**) и многих других..._(Web Components, Fullscreen, Websockets, Web Crypto, Web Authentication, Page Visibility, Performance, Touch Events, Drag and Drop, Geolocation, Pointer Events, Push, Encrypted Media Extensions, WebRTC, WebVTT, Web Notifications, Web Animations, Web VR, Web Workers, Service Workers, Intersection Observe...)_
 * **JavaScript на сервере (node JS)** - тут мы получаем совершенно другой набор утилит, которые позволяют нам напрямую управлять компьютером (**Path OS**), получать доступ к файлам и папкам (**File System**), управлять сетевыми ресурсами (**Net, URL, HTTP/2**), запускать процессы (**Child Processes**) и т.д. _(Performance Hooks, Async Hooks, Timers, Events, Cluster, Process, Stream, Assertion Testing, Inspector, Debugger, Errors, Console, Internationalization, Domain, DNS, TLS/SSL, Readline, Crypto, Buffer...)_  
-JavaSpript на сервере ближе к тому, что обычно делают другие языки программирования.  
-Тем не менее, Javascript в браузере (внутри браузера) - это то, что люди используют чаще всего в повседневной жизни.
+
+**JavaSpript на сервере** ближе к тому, что обычно делают другие языки программирования.  
+Тем не менее, **Javascript в браузере** (_внутри браузера_) - это то, что люди используют чаще всего в повседневной жизни.
 
 
 **JavaScript** - это типичный (обыкновенный) язык программирования для web браузеров:
