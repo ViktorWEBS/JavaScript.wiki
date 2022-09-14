@@ -8,7 +8,7 @@
 
 
 **JavaScript** - это типичный (обыкновенный) язык программирования для web браузеров:
-* у нас есть объявления функций `function name() {} ()=>{}` и вызовы функций `name ()`, объявления переменных `var name; let i;`, условные тесты `condition test: if (a===b) {} a>b`, итерационные циклы `for (of){} for(;;){}`, вызовы API веб-стандартов `document.createElement('p') / .innerText=message / document.body.querySelectorAll('p') / .remove() / document.body.append(p) / window.addEventListener()`, строковые шаблоны `\`${i+1}. ${text}\``
+* у нас есть объявления функций `function name() {} ()=>{}` и вызовы функций `name ()`, объявления переменных `var name; let i;`, условные тесты (condition test): `if (a===b) {} a>b`, итерационные циклы `for (of){} for(;;){}`, вызовы API веб-стандартов `document.createElement('p') / .innerText=message / document.body.querySelectorAll('p') / .remove() / document.body.append(p) / window.addEventListener()`, строковые шаблоны `\`${i+1}. ${text}\``
 
 
 **JavaScript** — язык скриптов, а не программирования.  
