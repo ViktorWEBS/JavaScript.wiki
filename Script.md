@@ -103,7 +103,7 @@ alert( 1 );
 Вот пример, с подобным скриптом (стоит искусственная задержка загрузки):
 <p>Важная информация не покажется, пока не загрузится скрипт.</p>
 
-<script src="[https://js.cx/hello/ads.js?speed=0](https://vk.com/away.php?to=https%3A%2F%2Fjs.cx%2Fhello%2Fads.js%3Fspeed%3D0)"></script>
+<script src="[https://js.cx/hello/ads.js?speed=0]"></script>
 
 <p>...Важная информация!</p>
 
