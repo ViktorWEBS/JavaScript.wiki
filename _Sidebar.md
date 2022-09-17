@@ -1,5 +1,5 @@
 Welcome to the JavaScript wiki!
 
-* [[about JavaScript]]
+* [[Про JavaScript|about JavaScript]]
 * [[Коментарі]]
 * [[Текст|Text]]
