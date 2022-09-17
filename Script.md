@@ -9,7 +9,7 @@
 ` <script src="file.js"></script>`  
 `</head>`  
 `<body>`  
-Цей текст не буде показано, доки браузер не виконає file.js.  
+`<p>Цей текст не буде показано, доки браузер не виконає file.js.</p>`  
 ` <script>...</script>`   
 `</body>`  
 `</html></code>`
